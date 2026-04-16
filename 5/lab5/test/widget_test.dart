@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:lab5/main.dart'; // Переконайтеся, що шлях до вашого файлу вірний
+import 'package:lab5/main.dart'; 
 
 void main() {
-  // --- Група 1: Юніт-тести для логіки валідації ---
   group('Validation Logic Tests', () {
     test('validates correct email format', () {
       expect(validateEmail('test@example.com'), true);
@@ -16,7 +15,6 @@ void main() {
     });
   });
 
-  // --- Група 2: Віджет-тести для UI ---
   testWidgets('Login Screen UI Test', (WidgetTester tester) async {
     await tester.pumpWidget(const MyApp());
 
